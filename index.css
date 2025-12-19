@@ -1,0 +1,12 @@
+.h4{
+    color: #464E62;
+}
+.h4:hover{
+    color: white;
+    transition: 0.5s;
+    text-decoration: underline;
+}
+
+.bt2:hover{
+    background-color: #2FBDFC;;
+}

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body style="background-color: #0B0F15;">
+    <div style="display: flex; align-items: center; gap: 40px;">
+        <div style="margin-left: 5rem; margin-top: 1rem;">
+            <img style="cursor: pointer;" src="data:image/png;base64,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" alt="">
+        </div>
+        <div style="background-color: #2d2f32d0; height: 10px; width: 250px; border-radius: 10px; padding: 20px; display: flex; gap: 20px; align-items: center;">
+           <i style="color: white;" class="bi bi-search"></i>  <input style="background: none; color: white; border: 10px solid white; outline-style: none; border: none; border-radius: 5px;" placeholder="Search"  type="text">
+        </div>
+        <div style="display: flex; gap: 30px; align-items: center; margin-left: 25rem;">
+            <h4 class="h4" style=" cursor: pointer; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Trade</h4>
+            <h4 class="h4" style=" cursor: pointer; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">P2P</h4>
+            <h4 class="h4" style=" cursor: pointer; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Partners</h4>
+            <h4 class="h4" style=" cursor: pointer; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Mining</h4>
+            <h4 class="h4" style=" cursor: pointer; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Academy</h4>
+            <div style="display: flex; gap: 20px;">
+                <button style="height: 40px; cursor: pointer; width: 100px; border: none; background-color: #464E62; color: white; border-radius: 5px;">Register</button>
+                <button style="height: 40px; cursor: pointer; width: 100px; border: none; background-color: rgb(7, 188, 233); border-radius: 5px;">Login</button>
+            </div>
+        </div>
+    </div>
+    <div style="display: flex; gap: 10px; color: #4ACDEF; margin-left: 5rem; margin-top: 10.5rem;">
+        <img style="width: 30px;" src="https://frontend-lolz-project.vercel.app/static/media/Subtract.c7f021828a73a4fcc8e8af9c97f39e14.svg" alt="">  <h4 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit ;">DECENTRALIZED CRYPTO PLATFORM</h4>
+    </div>
+    <div style="margin-left: 5rem;">
+        <h1 style="font-size: 4rem; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: inherit; color: white;">Buy, trade and store  <br> cryptocurrencies</h1>
+        <div style="background-color: #2d2f32d0; height: 5px; width: 330px; border-radius: 10px; padding: 20px; display: flex; gap: 20px; align-items: center;">
+           <i style="color: white;" class="bi bi-envelope"></i>  <input style="background: none; color: white; border: 10px solid white; outline-style: none; border: none; border-radius: 5px;" placeholder="Examplegmail.com"  type="text">
+           <div style="margin-left: 15px;">
+               <button style="height: 40px; cursor: pointer; width: 104px; border: none; background-color: rgb(7, 188, 233); border-radius: 5px;">Login</button>
+            </div>
+        </div>
+        </div>
+
+
+
+        <div style="margin-top: -23rem; margin-left: 40rem;">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexCharts Example</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+
+   
+</head>
+<body>
+ <style>
+        #chart {
+            max-width: 900px;
+            margin: 30px auto;
+        }
+    </style>
+<div id="chart"></div>
+
+<script>
+var options = {
+    series: [
+      {
+        name: 'PRODUCT AB',
+        data: [70, 55, 41, 67, 22, 43]
+    },
+      {
+        name: 'PRODUCT A',
+        data: [25, 55, 41, 67, 22, 43]
+    }, {
+        name: 'PRODUCT B',
+        data: [50, 23, 20, 8, 13, 27]
+    }, {
+        name: 'PRODUCT C',
+        data: [21, 17, 15, 15, 21, 14]
+    }, {
+        name: 'PRODUCT D',
+        data: [12, 7, 25, 13, 22, 8]
+    }],
+    chart: {
+        type: 'bar',
+        height: 350,
+        stacked: true,
+        toolbar: {
+            show: true
+        },
+        zoom: {
+            enabled: true
+        }
+    },
+    responsive: [{
+        breakpoint: 480,
+        options: {
+            legend: {
+                position: 'bottom',
+                offsetX: -10,
+                offsetY: 0
+            }
+        }
+    }],
+    plotOptions: {
+        bar: {
+            horizontal: false,
+            borderRadiusApplication: 'end',
+            borderRadiusWhenStacked: 'last',
+            dataLabels: {
+                total: {
+                    enabled: true,
+                    style: {
+                        fontSize: '13px',
+                        fontWeight: 900
+                    }
+                }
+            }
+        },
+    },
+    xaxis: {
+        type: 'datetime',
+        categories: [
+            '01/01/2011 GMT',
+            '01/02/2011 GMT',
+            '01/03/2011 GMT',
+            '01/04/2011 GMT',
+            '01/05/2011 GMT',
+            '01/06/2011 GMT'
+        ],
+    },
+    legend: {
+        position: 'right',
+        offsetY: 40
+    },
+    fill: {
+        opacity: 1
+    }
+};
+
+var chart = new ApexCharts(document.querySelector("#chart"), options);
+chart.render();
+</script>
+
+        </div>
+
+        <div class="table" style="background-color: #11161f; padding: 10px;  height: 700px; margin-top: 5rem;">
+
+            <div style="background-color: #202227; border-radius: 20px; width: 83%; height: 430px; overflow-y: scroll; justify-content: center; margin-left: 10rem; margin-top: 5rem; padding-left: 20px; border: 1px solid grey;">
+                <div style="display: flex; gap: 300px; justify-content: center; margin-left: -25rem; color: white;">
+                    <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Assets</h3>
+                    <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Price</h3>
+                    <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Change</h3>
+                    <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Volume</h3>
+                </div>
+                <hr style="color: grey; width: 100%;">
+                    <div style="display: flex; gap: 300px; justify-content: center; color: white; align-items: center; margin-top: 20px;">
+                        <img style="cursor: pointer;" src="./Frame 12138260.png" alt="">
+                        <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">$ 30000</h3>
+                        <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; color: red; font-weight: inherit;">15 %</h3>
+                        <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">2000000m</h3>
+                        <button class="bt2" style="height: 35px; width: 80px; border: none; color: #2FBDFC; border: 1px solid; border-radius: 5px; cursor: pointer; background: none;">Trade</button>
+                    </div>
+                <hr style="color: grey;">
+                <div style="display: flex; gap: 300px; justify-content: center; color: white; align-items: center; margin-top: 20px;">
+                <img style="cursor: pointer" src="./Frame 12138262.png" alt="">
+                <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">$ 30000</h3>
+                <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; color: rgb(4, 206, 72); font-weight: inherit;">15 %</h3>
+                <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">2000000m</h3>
+                <button class="bt2" style="height: 35px; width: 80px; border: none; color: #2FBDFC; border: 1px solid; border-radius: 5px; cursor: pointer; background: none;">Trade</button>
+            </div>
+            <hr style="color: grey;">
+            <div style="display: flex; gap: 300px; justify-content: center; color: white; align-items: center; margin-top: 20px;">
+                <img style="cursor: pointer" src="./Frame 12138263.png" alt="">
+                <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">$ 30000</h3>
+                <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; color: red; font-weight: inherit;">15 %</h3>
+                <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">2000000m</h3>
+                <button class="bt2" style="height: 35px; width: 80px; border: none; color: #2FBDFC; border: 1px solid; border-radius: 5px; cursor: pointer; background: none;">Trade</button>
+            </div>
+            <hr style="color: grey;">
+            <div style="display: flex; gap: 300px; justify-content: center; color: white; align-items: center; margin-top: 20px;">
+                <img style="cursor: pointer" src="./Frame 12138264.png" alt="">
+                <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">$ 30000</h3>
+                <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; color: rgb(4, 206, 72); font-weight: inherit;">15 %</h3>
+                <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">2000000m</h3>
+                <button class="bt2" style="height: 35px; width: 80px; border: none; color: #2FBDFC; border: 1px solid; border-radius: 5px; cursor: pointer; background: none;">Trade</button>
+            </div>
+            <hr style="color: grey;">
+            <div style="display: flex; gap: 300px; justify-content: center; color: white; align-items: center; margin-top: 20px;">
+                <img style="cursor: pointer" src="./Frame 12138261 (1).png" alt="">
+                <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">$ 30000</h3>
+                <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; color: red; font-weight: inherit;">15 %</h3>
+                <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">2000000m</h3>
+                <button class="bt2" style="height: 35px; width: 80px; border: none; color: #2FBDFC; border: 1px solid; border-radius: 5px; cursor: pointer; background: none;">Trade</button>
+            </div>
+            <hr style="color: grey;">
+            <div style="display: flex; gap: 300px; justify-content: center; color: white; align-items: center; margin-top: 20px;">
+                <img style="cursor: pointer" src="./Frame 12138265.png" alt="">
+                <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">$ 30000</h3>
+                <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; color: rgb(4, 206, 72); font-weight: inherit;">15 %</h3>
+                <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">2000000m</h3>
+                <button class="bt2" style="height: 35px; width: 80px; border: none; color: #2FBDFC; border: 1px solid; border-radius: 5px; cursor: pointer; background: none;">Trade</button>
+            </div>
+        </div>
+        <div style="text-align: center; margin-left: -1rem; margin-top: 20px; cursor: pointer;">
+            <button class="assets" style="height: 40px; width: 1750px; cursor: pointer; border: none; background-color: #2b3545; color: white; border-radius: 10px;">All assets</button>
+    </div>
+    <div style="margin-left: 11rem; margin-top: 20rem;">
+        <h1 style="font-size: 3.5rem; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: white;">Bitles is your reliable guide in <br> the world of digital assets</h1>
+        <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit; color: gray;">The Bitles app is a comprehensive solution for trading digital assets. Buy <br> and sell cryptocurrencies quickly and openly, comfortably and safely from <br> anywhere in the world.</h3>
+        <div style="margin-top: -20rem; margin-left: 68rem;">
+            <img src="https://frontend-lolz-project.vercel.app/static/media/color.d10991a0e29498b2065f.png" alt="">
+        </div>
+        <div style="display: flex; gap: 50px; margin-top: -25rem; margin-left: 65rem;">
+            <div>
+                <img src="./path16.svg" alt="">
+                <div style="margin-top: 4rem;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="240" height="29" viewBox="0 0 240 29" fill="none">
+                        <path d="M213.077 24.8931C214.367 26.3229 221.454 33.1759 232.578 25.2225C240.621 18.6676 240.42 4.45614 239.648 0.164551C239.378 0.78912 230.036 22.1987 213.077 24.8931ZM239.646 0.160918C239.548 0.118329 229.2 -1.35806 218.969 5.53699C212.617 9.81859 211.777 16.0852 212.067 20.2609C226.938 18.5193 239.309 0.6519 239.646 0.160918Z" fill="#D5EAFF"/>
+                        <path d="M239.646 0.160918C239.548 0.118329 229.2 -1.35806 218.969 5.53699C212.617 9.81859 211.777 16.0852 212.067 20.2609C226.938 18.5193 239.309 0.6519 239.646 0.160918Z" fill="#D5EAFF"/>
+                        <path d="M16.5899 24.0573H5.00529V17.6007H16.5899C19.486 17.6007 20.9656 19.0502 20.9656 20.9279C20.9656 22.7397 19.5175 24.0573 16.5899 24.0573ZM16.2121 14.1419H5.00529V8.70648H16.2121C19.2656 8.70648 20.4619 9.8265 20.4619 11.3748C20.4619 12.7913 19.0768 14.1419 16.2121 14.1419ZM19.1712 15.789C24.0506 15.6242 25.8135 13.0877 25.8135 10.3206C25.8135 7.28998 23.5154 4.78641 17.912 4.78641H0V27.9115H18.4472C23.0432 27.9115 26.4745 25.9021 26.4745 21.5867C26.4745 18.5231 24.5543 15.9207 19.1712 15.789ZM32.3863 4.78641V27.9115H37.3916V4.78641H32.3863ZM57.6896 9.16766H68.7075V4.78641H41.6664V9.16766H52.6843V27.9115H57.6896V9.16766ZM72.9823 4.78641V27.9115H77.9876V18.8855H89.7296V15.0972H77.9876V8.77236H97.0644V4.78641H72.9823ZM101.119 4.78641V27.9115H106.124V4.78641H101.119ZM117.86 10.4194L134.45 27.9115H140.116V4.78641H135.174V21.4549L119.245 4.78641H112.886V27.9115H117.86V10.4194ZM146.878 4.78641V27.9115H171.369V24.0244H151.883V17.6666H163.562V14.076H151.883V8.77236H171.369V4.78641H146.878ZM204.888 4.78641H198.278L189.841 12.923L181.467 4.78641H174.762L186.536 16.1843L174.322 27.9115H180.932L189.778 19.3796L198.592 27.9115H205.329L193.083 16.1513L204.888 4.78641Z" fill="#D5EAFF"/>
+                    </svg>
+                </div>
+<div style="margin-top: 5rem;">
+
+    <svg xmlns="http://www.w3.org/2000/svg" width="191" height="30" viewBox="0 0 191 30" fill="none">
+        <path d="M17.8356 0.0418418C21.1479 -0.180646 24.5239 0.48681 27.4859 1.98066C31.8811 4.14197 35.3845 8.01962 37.0088 12.5965C37.7414 14.6307 38.1236 16.7602 38.1236 18.9215V26.8993C38.1236 27.2171 38.1236 27.5668 38.0599 27.8846C37.8688 28.6792 37.2955 29.4102 36.5311 29.7599C35.9897 30.0141 35.3845 30.0459 34.8431 29.9506C33.6328 29.7281 32.6773 28.5839 32.6773 27.3443C32.6773 24.8651 32.6773 22.386 32.6773 19.9068C32.7092 19.2076 32.7092 18.4448 32.327 17.8409C31.7219 16.6966 30.1931 16.1563 29.0147 16.6331C27.9955 16.9827 27.263 18.0316 27.2311 19.1122C27.2311 21.6232 27.2311 24.1341 27.2311 26.645C27.2311 27.1218 27.263 27.5985 27.1037 28.0435C26.8489 28.9335 26.1164 29.6327 25.2246 29.887C24.0462 30.2048 22.7085 29.6963 22.1352 28.6156C21.7212 27.98 21.753 27.1854 21.7849 26.4543C21.7849 23.9434 21.7849 21.4642 21.7849 18.9533C21.753 17.6819 20.702 16.5377 19.4599 16.3788C18.6318 16.2517 17.7719 16.5377 17.1667 17.1098C16.6253 17.6184 16.3387 18.3494 16.3387 19.0804V26.359C16.3387 26.9629 16.4024 27.5986 16.1794 28.1707C15.8291 29.2195 14.7781 29.9823 13.6633 29.9506C12.5168 30.0141 11.402 29.2195 11.0517 28.1707C10.8606 27.6303 10.8924 27.09 10.8924 26.5179C10.8924 24.007 10.8924 21.496 10.8924 18.9851C10.8924 17.7455 9.90512 16.6013 8.69485 16.3788C7.58012 16.1563 6.36985 16.6966 5.79657 17.7137C5.57362 18.1269 5.44622 18.6037 5.44622 19.0804V27.2489C5.44622 28.0435 5.09588 28.8381 4.49074 29.3467C3.56712 30.1413 2.0702 30.2048 1.11472 29.4738C0.41404 28.997 0 28.1707 0 27.3125V19.0487C0 15.9338 0.796232 12.819 2.29315 10.0538C3.50342 7.79713 5.19143 5.79473 7.19793 4.20553C10.1599 1.72638 13.95 0.26433 17.8356 0.0418418Z" fill="#D5EAFF"/>
+        <path d="M92.2673 9.60882H88.1269C88.2861 6.71647 88.8913 4.11019 91.5348 2.45742C94.1782 0.836438 97.0765 0.45503 100.102 0.709302C101.727 0.836438 103.351 1.18607 104.848 1.88531C107.491 3.0931 108.797 5.15906 108.797 8.0514C108.797 13.1686 108.797 18.2859 108.797 23.4031C108.797 25.2783 109.179 25.6279 111.058 25.4372C111.249 25.4055 111.472 25.3737 111.663 25.3419C111.695 25.4372 111.695 25.5326 111.695 25.5962V28.711C110.198 29.2195 108.67 29.3785 107.173 28.9653C106.058 28.6474 105.357 27.8528 104.975 26.8039C104.784 26.2636 104.657 25.6915 104.497 25.0876C104.338 25.2783 104.211 25.4372 104.052 25.5962C100.771 28.9017 96.8854 30.3002 92.2991 29.1242C89.0505 28.2978 86.8211 25.3419 86.7255 21.9728C86.6937 20.8921 86.7892 19.8115 87.044 18.7626C87.6491 16.347 89.369 14.885 91.5348 13.8997C93.0635 13.2004 94.7197 13.0097 96.3759 12.7872C98.3187 12.5329 100.23 12.3105 102.172 12.0244C103.478 11.8337 104.147 11.1344 104.338 9.83131C104.752 7.19324 103.574 5.44512 101.026 4.80944C99.4971 4.42803 97.9365 4.36447 96.3759 4.65052C94.0827 5.06371 92.8087 6.36686 92.3628 8.62352C92.3947 8.94136 92.331 9.25919 92.2673 9.60882ZM104.466 14.6943C102.555 15.7113 100.707 15.9656 98.8282 16.2517C97.2676 16.5059 95.6752 16.7284 94.1464 17.2052C92.1399 17.8727 91.2163 19.5254 91.4074 21.7503C91.5666 23.5938 92.8087 25.0876 94.8152 25.4055C97.9046 25.914 100.644 25.0558 102.809 22.7674C103.446 22.0999 103.956 21.1464 104.083 20.2564C104.37 18.4765 104.338 16.6649 104.466 14.6943ZM163.482 20.034C163.387 20.4789 163.323 20.8603 163.227 21.21C161.444 26.645 157.813 28.9653 153.418 29.4738C145.806 30.3002 141.443 25.3419 140.328 20.0658C139.436 15.8703 139.563 11.7066 141.411 7.76535C143.162 4.04662 145.965 1.59925 150.137 0.868222C155.138 -0.0217298 162.208 2.45742 163.387 10.2445C163.705 12.2469 163.769 14.3129 163.96 16.4106H144.596C144.755 19.2712 145.201 21.941 147.303 24.007C148.163 24.8651 149.277 25.2783 150.488 25.5008C154.405 26.2001 157.654 24.3248 158.928 20.5425C159.055 20.1293 159.246 20.0022 159.66 20.034C160.902 20.034 162.145 20.034 163.482 20.034ZM144.755 12.7237H159.246C159.087 11.0391 158.8 9.48168 158.004 8.01962C157.24 6.62112 156.125 5.60404 154.596 5.0955C149.596 3.37916 144.436 7.35216 144.755 12.7237ZM173.897 28.5521H169.502V1.28142H173.674V5.0955C173.992 4.74587 174.184 4.52339 174.375 4.3009C177.369 0.900012 181.127 0.0100562 185.395 1.05893C188.356 1.78996 190.013 3.8877 190.586 6.81183C190.809 8.01962 190.968 9.2592 190.968 10.467C191 16.3152 191 22.1635 191 28.0117C191 28.1707 190.968 28.3296 190.968 28.5203H186.477V27.7893C186.477 22.3224 186.509 16.8556 186.446 11.3887C186.446 10.1809 186.254 8.94136 185.904 7.76535C185.331 5.85831 183.802 4.84122 181.796 4.74587C178.133 4.61873 175.235 6.55756 174.343 9.79952C174.024 10.9755 173.929 12.2151 173.929 13.4547C173.897 18.2541 173.897 23.0217 173.897 27.7575V28.5521ZM115.963 1.28142H120.199V12.8508C120.454 12.5965 120.613 12.4694 120.772 12.3105C124.244 8.78243 127.716 5.22263 131.187 1.69461C131.474 1.37677 131.76 1.24963 132.206 1.24963C133.831 1.28142 135.487 1.24963 137.27 1.24963C137.016 1.50391 136.888 1.66282 136.729 1.82174C133.671 4.873 130.646 7.95605 127.556 10.9755C127.206 11.3252 127.206 11.5476 127.429 11.9291C130.773 17.237 134.085 22.5449 137.398 27.8528C137.525 28.0435 137.621 28.2342 137.78 28.5203C137.557 28.5521 137.398 28.5521 137.207 28.5521C135.678 28.5521 134.181 28.5521 132.652 28.5521C132.238 28.5521 132.047 28.3931 131.824 28.0753C129.276 23.8163 126.728 19.5572 124.18 15.2664C124.053 15.0757 123.957 14.885 123.798 14.6625C122.62 15.8385 121.473 16.9509 120.326 18.1269C120.167 18.2858 120.135 18.5719 120.135 18.7944C120.135 21.7821 120.135 24.7698 120.135 27.7575V28.5203C119.307 28.5203 118.479 28.5203 117.683 28.5203C117.11 28.5203 116.313 28.6792 115.995 28.3614C115.708 28.1071 115.868 27.2807 115.868 26.7086V2.01245C115.963 1.85353 115.963 1.59926 115.963 1.28142ZM67.0745 1.24963C63.6348 4.65052 60.2906 7.98784 56.9146 11.3252C60.5454 17.1098 64.0807 22.7674 67.6797 28.5521C67.393 28.5521 67.2019 28.5839 67.0108 28.5839C65.5458 28.5839 64.0489 28.5839 62.5838 28.5839C62.1697 28.5839 61.915 28.4249 61.692 28.0753C59.1441 23.8163 56.5961 19.5572 54.0482 15.2664C53.9526 15.0757 53.8252 14.9167 53.666 14.6625C53.029 15.3299 52.4557 16.061 51.755 16.5695C50.3218 17.6502 49.9078 18.9851 50.0033 20.765C50.1626 23.0852 50.0352 25.4372 50.0352 27.7575V28.5203H45.8311V1.28142H50.0352V12.6601C50.1307 12.7236 50.2263 12.7872 50.29 12.8508C50.4174 12.6601 50.4811 12.4376 50.6085 12.2787C54.0482 8.75066 57.5198 5.25441 60.9595 1.69461C61.278 1.37677 61.5646 1.21785 62.0424 1.24963C63.4756 1.28142 64.9088 1.24963 66.342 1.24963C66.5649 1.24963 66.756 1.24963 67.0745 1.24963ZM75.4827 5.79474C77.6166 2.67991 79.8779 0.0736299 84.082 0.836445V5.50868C82.9673 5.57225 81.8526 5.54047 80.8016 5.76296C78.2218 6.30329 76.2153 8.6553 75.8012 11.5159C75.7375 12.088 75.6738 12.6601 75.6738 13.2322C75.6738 18.0951 75.6738 22.9581 75.6738 27.821V28.5839H71.3423V1.34498H75.4827C75.4827 2.77526 75.4827 4.20554 75.4827 5.79474Z" fill="#D5EAFF"/>
+    </svg>
+</div>
+            </div>
+            <div>
+                <div>
+                    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAAAwCAYAAADab77TAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAVBSURBVHgB7ZxNUhtHFMf/PYNJKt7Ii9hmJ5YOHxEnQJwA5wTGJ7A5QdAJICdAnMD4BMgngBjsLFGqUkXAi0wWycLlmfZ7Qsby8HpmJHULtap/G1dNd2vm9ZvX72swEAgEAoFAIBCwjkLAOu+u9Ll0femhWsSEmUPABXVMCRECM01Q8IwTFDzjBAXPOEHBM05Q8IxzkyadXekjjEZXa/yJDJ2VBdUpmkj54b4WUghKxruUIz5HRU7/1nsqws9VfmcUuZRGkpFMWqGT/o/O2qJK4IAx9ryU5Ydqg/+9KXTQ5muMi0Y3zdBaXVBtafjtpX4aK7ySxrIUG2UvCHP6QTcjjSP59nhOgrUHr1mRC2h/TNFaW1DdKpNN96SXT1WZZ4Mv97J7RCvU4xj77y71+fGFrueHVx+pQ7ptR1pK635FpVvI89h688q1yNZ8hCNJpmnHjQ8mRfc25FzX8kMp0JKW0KvcPL3QTRTA1kvHpzgnTVH5iB+JApmmGXdBFm3I3Pd4mb+88qPqjGrFKrv9e33aVY73sWEl38cuPKLcB2u0KNjoCitrOqUjOcKmNtdek4//YTEfpBT5UZMv5uNxPoZYxI9SLD4x+EeDXAld3Jbm0+w6vYBN2ph1GCCZHhQFXlV9MAVZWyggUnimhRNLZ3hDptkuWvvFXZU2G7Ly6PglPegePfkLYaz23Q+9BzwcvMhWfHapD0jcZ/kFfSvu5K/fi7ADmfaTisHPAEmZvz670FuK4glpLL6Pp3xfjEnpM1ySSxL6fZRBnC9VjDesHNH0oHx0im80+dyGdD3Oegq7tUbyxWy90svAkPWKPn1clikTIOs5kMYoDqjDE6z5YNqM18PMZ6ujXPM3aSzviy1bb3UMsYJP2Ayyho4uP81jDyVWbLJeTotcWe8NGbyKmCWsKLivhE1xMDNbwdoDlZRZscl6KcA7cGq96Pk60S3EwAk8YWwFs6VxfiiNsZWVpS9sxTwvf52t+C0HOgbrXVpQO3AE57rvrzSnQw3p3j9RwQaeUBpFRzF2KUoWAyh1nR7VTWs/aTkVGYStmH6/Rb91K2KNDVFshrGP5pqpDqyuXU1dG1yOhXtPlCrfZDVG+TKPcrXt1cfV3nROF95/0GLOl6ffUGhjPGr0O00MC/n85QVn5VAnuKhkJZnCxvJjtTfMorSiZdyRBSWpxi8u3YIrXCi4FmXYH7YwX1TCHODEYUOhiBoFVrtltfJpxF2zIcbx2V+6McyyMiumMmapT3cGyUTxyBG3POERVXxwm5vfpsGCum1N3cMrikjXqjbM2YrJF3cM9dfXFhsKxvSM4eCR6sDrUo2d+tn7JJOzjwBsU16LpnyzbGP7zQNu5H8beX7tKO2gIikV0mlzm/nrlJP+A3skK4+K/ekf7GLIYgUl14aV6S6xckSz5RUULNbhIVxESZXcY6ajehOeYK8WbajuaEOzwQf4xTUM1eEJ1v42iY7QBHJH2ft6rkChTLQNbzAl2FNwSpYqnwdeBCMSx1fGLKBQJkrlmpgSbDYbpIY/R7+/w0O4Hj2v5VKpTzKVWjAprkEJvjwWU802QyO67rqYjq2pLMybihY6okLN9Wc7LzgLEOd41E0qV3CEXVU8XjCIJNZTqeBe0cI4WlJ8n9MYqgx7lzj90xXq2bZc92wnjmcyuVMwd16GbDhMPSSTbw0H6/+FA6cIWmFnIt8pTwpyNVQ+3fatVch8VXBBvbkCJ1TJ6lJp77CgOFCJXj6d3X4WakH+i1EYUS7NSuXPjSzINDKqV1uwtxeBQCAQCAQCATt8Buxb+ZM+nGw1AAAAAElFTkSuQmCC" alt="">
+                </div>
+                <div style="margin-top: 4rem;">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="240" height="46" viewBox="0 0 240 46" fill="none">
+                        <path d="M19.96 0L0 11.5V34.5L19.96 46L39.92 34.5V11.5L19.96 0ZM19.96 0L0 11.5V34.5L19.96 46L39.92 34.5V11.5L19.96 0Z" fill="#D5EAFF"/>
+                        <path d="M27.84 37.0156H25L21.6 33.901V32.3038L25.12 28.9496V23.6389L29.72 20.6441L34.96 24.5972L27.84 37.0156ZM16.08 28.6302L16.6 23.6389L14.88 19.1667H25.04L23.36 23.6389L23.84 28.6302H16.08ZM18.4 33.901L15 37.0556H12.12L4.96 24.5972L10.24 20.684L14.88 23.6389V28.9496L18.4 32.3038V33.901ZM12.08 9.94272H27.8L29.68 17.9288H10.24L12.08 9.94272ZM19.96 0L0 11.5V34.5L19.96 46L39.92 34.5V11.5L19.96 0Z" fill="#D5EAFF"/>
+                        <path d="M62.32 33.6615C57.04 33.6615 53.16 29.5486 53.16 24.4774C53.16 19.4062 57.08 15.1736 62.36 15.1736C65.72 15.1736 67.8 16.4114 69.44 18.2083L66.92 20.9236C65.68 19.6059 64.36 18.7274 62.32 18.7274C59.36 18.7274 57.2 21.283 57.2 24.3976C57.2 27.592 59.4 30.1476 62.52 30.1476C64.44 30.1476 65.84 29.2292 67.12 27.9514L69.56 30.3871C67.8 32.2639 65.76 33.6615 62.32 33.6615Z" fill="#D5EAFF"/>
+                        <path d="M77.28 33.6615H73.2V15.2135H77.28V19.526C78.4 16.8906 80.44 15.0538 83.56 15.2135V19.526H83.32C79.76 19.526 77.28 21.842 77.28 26.5538V33.6615Z" fill="#D5EAFF"/>
+                        <path d="M104.88 15.1337L95.88 38.6128H91.76L93.72 33.6615L86 15.1337H90.36L95.6 28.8299L100.64 15.1337H104.88Z" fill="#D5EAFF"/>
+                        <path d="M116.88 18.6875C114.12 18.6875 111.72 20.9236 111.72 24.3976C111.72 27.8715 114.16 30.1076 116.88 30.1076C119.68 30.1076 121.96 27.9114 121.96 24.3976C121.96 20.8837 119.64 18.6875 116.88 18.6875ZM117.8 33.6215C114.88 33.6215 113.04 32.1441 111.8 30.5069V38.6128H107.72V15.1337H111.8V18.4479C113.12 16.6111 114.96 15.1337 117.8 15.1337C122 15.1337 126.08 18.4479 126.08 24.3576C126.08 30.2673 122.04 33.6215 117.8 33.6215Z" fill="#D5EAFF"/>
+                        <path d="M135 19.0069V27.7118C135 29.2691 135.8 29.908 137.2 29.908H138.8V33.5417H136C133.04 33.5417 130.92 32.2239 130.92 28.3507V19.0069H128.68V15.533H130.92V10.6615H135V15.533H138.8V19.0069H135Z" fill="#D5EAFF"/>
+                        <path d="M151.64 18.6875C148.36 18.6875 146.28 21.243 146.28 24.3576C146.28 27.5121 148.52 30.1076 151.68 30.1076C154.96 30.1076 157.04 27.5521 157.04 24.4375C157.12 21.283 154.84 18.6875 151.64 18.6875ZM151.64 33.6615C146.24 33.6615 142.24 29.5486 142.24 24.4774C142.24 19.3663 146.28 15.1736 151.72 15.1736C157.16 15.1736 161.16 19.2864 161.16 24.3976C161.16 29.4288 157.16 33.6615 151.64 33.6615Z" fill="#D5EAFF"/>
+                        <path d="M200.08 18.6875C196.8 18.6875 194.72 21.243 194.72 24.3576C194.72 27.5121 196.96 30.1076 200.12 30.1076C203.4 30.1076 205.48 27.5521 205.48 24.4375C205.52 21.283 203.28 18.6875 200.08 18.6875ZM200.08 33.6615C194.68 33.6615 190.68 29.5486 190.68 24.4774C190.68 19.3663 194.72 15.1736 200.16 15.1736C205.6 15.1736 209.6 19.2864 209.6 24.3976C209.6 29.4288 205.56 33.6615 200.08 33.6615Z" fill="#D5EAFF"/>
+                        <path d="M233.76 15.1337C237.64 15.1337 240 17.5694 240 21.9219V33.6215H235.92V23.1597C235.92 20.3246 234.6 18.8472 232.32 18.8472C230.12 18.8472 228.52 20.4045 228.52 23.2396V33.6615H224.44V23.1597C224.44 20.4045 223.08 18.8472 220.84 18.8472C218.6 18.8472 217.04 20.5243 217.04 23.2795V33.6615H212.96V15.1736H217.04V18.2083C218.2 16.651 219.72 15.1736 222.44 15.1736C225 15.1736 226.76 16.4115 227.72 18.2882C229.2 16.3715 231.08 15.1337 233.76 15.1337Z" fill="#D5EAFF"/>
+                        <path d="M164.72 29.7083L166.48 28.7101H166.72L168.52 29.7083L168.64 29.908V31.9844L168.52 32.184L166.72 33.1823H166.48L164.72 32.184L164.6 31.9844V29.908L164.72 29.7083Z" fill="#D5EAFF"/>
+                        <path d="M181 33.6215C175.72 33.5017 171.92 29.309 172 24.2379C172.08 19.1667 176.08 15.0139 181.4 15.1337C184.76 15.2136 186.84 16.4913 188.44 18.3281L185.88 21.0035C184.68 19.6858 183.36 18.7274 181.32 18.6875C178.36 18.6476 176.16 21.1233 176.12 24.2778C176.04 27.4722 178.2 30.0677 181.32 30.1077C183.24 30.1476 184.68 29.2691 185.96 27.9913L188.36 30.467C186.56 32.3438 184.48 33.7014 181 33.6215Z" fill="#D5EAFF"/>
+                    </svg>
+                </div>
+                    <div style="margin-top: 4rem;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="196" height="35" viewBox="0 0 196 35" fill="none">
+                            <path d="M39.558 9.77133C32.4377 9.77133 26.8743 15.1746 26.8743 22.4079C26.8743 29.6412 32.2972 34.9982 39.558 34.9982C46.8187 34.9982 52.3359 29.5488 52.3359 22.3617C52.3359 15.2208 46.913 9.77133 39.558 9.77133ZM39.606 29.7853C35.5513 29.7853 32.5801 26.6373 32.5801 22.4097C32.5801 18.1341 35.5032 14.9878 39.558 14.9878C43.6607 14.9878 46.6301 18.1821 46.6301 22.4097C46.6301 26.6373 43.6607 29.7853 39.606 29.7853ZM53.8909 15.2688H57.4279V34.5305H63.0857V10.2409H53.8909V15.2688ZM12.6356 14.986C15.6068 14.986 17.9642 16.8179 18.8592 19.5427H24.8478C23.7625 13.7179 18.9535 9.77133 12.6837 9.77133C5.56345 9.77133 0 15.1746 0 22.4097C0 29.6448 5.4229 35 12.6837 35C18.8129 35 23.7163 31.0534 24.8016 25.1807H18.8592C18.0105 27.9054 15.6531 29.7853 12.6819 29.7853C8.57914 29.7853 5.70401 26.6373 5.70401 22.4097C5.70578 18.1341 8.53466 14.986 12.6356 14.986ZM161.392 20.0602L157.243 19.4502C155.262 19.1692 153.848 18.5111 153.848 16.9602C153.848 15.2688 155.688 14.424 158.186 14.424C160.92 14.424 162.666 15.5978 163.043 17.524H168.512C167.898 12.6383 164.126 9.77311 158.328 9.77311C152.339 9.77311 148.379 12.8269 148.379 17.1487C148.379 21.2821 150.973 23.6796 156.205 24.4301L160.354 25.0401C162.383 25.3212 163.514 26.1215 163.514 27.6244C163.514 29.5505 161.534 30.3491 158.799 30.3491C155.451 30.3491 153.565 28.9867 153.282 26.9201H147.719C148.238 31.6652 151.962 35 158.751 35C164.929 35 169.03 32.181 169.03 27.3416C169.03 23.0197 166.06 20.7645 161.392 20.0602ZM60.2568 0.234768C58.1823 0.234768 56.6255 1.73764 56.6255 3.80431C56.6255 5.87098 58.1805 7.37385 60.2568 7.37385C62.3313 7.37385 63.8881 5.87098 63.8881 3.80431C63.8881 1.73764 62.3313 0.234768 60.2568 0.234768ZM143.287 18.5573C143.287 13.2964 140.081 9.77311 133.292 9.77311C126.879 9.77311 123.296 13.0154 122.588 17.9953H128.2C128.482 16.0692 129.991 14.472 133.197 14.472C136.074 14.472 137.489 15.7401 137.489 17.291C137.489 19.3114 134.895 19.8272 131.688 20.1563C127.351 20.6258 121.976 22.1287 121.976 27.7667C121.976 32.1365 125.23 34.9538 130.416 34.9538C134.471 34.9538 137.017 33.2624 138.291 30.5839C138.48 32.9796 140.271 34.5305 142.771 34.5305H146.071V29.5043H143.289V18.5573H143.287ZM137.723 24.6649C137.723 27.9072 134.895 30.3029 131.452 30.3029C129.329 30.3029 127.538 29.41 127.538 27.5319C127.538 25.1362 130.415 24.4781 133.055 24.1971C135.601 23.9623 137.015 23.3985 137.723 22.3172V24.6649ZM107.689 9.77133C104.53 9.77133 101.889 11.0875 100.003 13.2946V0H94.3456V34.5305H99.909V31.3362C101.795 33.6376 104.483 35 107.689 35C114.479 35 119.619 29.6448 119.619 22.4097C119.619 15.1746 114.384 9.77133 107.689 9.77133ZM106.841 29.7853C102.786 29.7853 99.8148 26.6373 99.8148 22.4097C99.8148 18.1821 102.832 14.9878 106.887 14.9878C110.99 14.9878 113.865 18.1358 113.865 22.4097C113.865 26.6373 110.895 29.7853 106.841 29.7853ZM80.8133 9.77133C77.1357 9.77133 74.7303 11.2742 73.3158 13.3889V10.2409H67.7044V34.5287H73.3621V21.3283C73.3621 17.6165 75.7195 14.986 79.2085 14.986C82.4625 14.986 84.489 17.2875 84.489 20.624V34.5305H90.1468V20.2025C90.1485 14.0932 86.9905 9.77133 80.8133 9.77133ZM196 21.6111C196 14.6588 190.908 9.77311 184.071 9.77311C176.81 9.77311 171.481 15.2226 171.481 22.4097C171.481 29.9738 177.187 35 184.165 35C190.059 35 194.68 31.5229 195.858 26.591H189.963C189.115 28.752 187.04 29.9738 184.258 29.9738C180.626 29.9738 177.892 27.7186 177.28 23.772H195.998V21.6111H196ZM177.611 19.7312C178.507 16.3484 181.053 14.705 183.976 14.705C187.182 14.705 189.634 16.5369 190.2 19.7312H177.611Z" fill="#D5EAFF"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div style="margin-top: 10rem; display: flex; justify-content: center; gap: 310px;">
+                <img style="margin-left: -12rem; cursor: pointer;" src="
+                https://frontend-lolz-project.vercel.app/static/media/card-1.2116cd0f61d265f176e39fa4b7578a80.svg" alt="">
+                <img style="cursor: pointer;" src="
+                https://frontend-lolz-project.vercel.app/static/media/card-2.e8cc7c89bce542d00a47ad1739ca7546.svg" alt="">
+                <img style="cursor: pointer;" src="
+                https://frontend-lolz-project.vercel.app/static/media/card-3.a8798f587f5d1b412ccd0b0824a0e5ab.svg" alt="">
+            </div>
+            <div style="display: flex; gap: 100px; justify-content: center;">
+                <div>
+                    <h2 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: white; ">User Safe Asset Fund <br> (SAFU)world</h2>
+                    <h3 style="color: #464E62; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Bitlist holds 10% of all trading fees <br> in a protected asset fund to protect <br> a portion of user funds.</h4>
+                    </div>
+                    <div>
+                        <h2 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: white; ">User Access Control</h2>
+                        <h3 style="color: #464E62; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Personalized access control allows <br> you to limit the devices and <br> addresses that can access your <br> account.</h4>
+                        </div>
+                        <div>
+                            <h2 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: white; ">Improved data encryption   </h2>
+                            <h3 style="color: #464E62; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Your transaction data is encrypted <br> - only you can access your <br> personal data.</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+            <div style="margin-top: 10rem; display: flex; justify-content: center; gap: 310px;">
+                <img  style="margin-left: -12rem; cursor: pointer;" src="
+                https://frontend-lolz-project.vercel.app/static/media/card-4.10ae91b56ed3f4a96fb0706e3c408b72.svg" alt="">
+                <img style="cursor: pointer;" src="
+                https://frontend-lolz-project.vercel.app/static/media/card-5.9ec0d543fd2b76fb1af7ac8b06780395.svg" alt="">
+                <img style="cursor: pointer;" src="
+                https://frontend-lolz-project.vercel.app/static/media/card-6.910fdb6ee254bfdf707ef19713c3d9eb.svg   " alt="">
+            </div>
+            <div style="display: flex; gap: 125px; justify-content: center;">
+                <div>
+                    <h2 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: white; ">User Safe Asset Fund <br> (SAFU)world</h2>
+                    <h3 style="color: #464E62; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">24/7 real-time support is always <br> ready to help you.</h4>
+                    </div>
+                    <div>
+                        <h2 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: white; ">User Access Control</h2>
+                        <h3 style="color: #464E62; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Transfer funds to and from your <br> accounts quickly and easily.</h4>
+                        </div>
+                        <div>
+                            <h2 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: white; ">Improved data encryption   </h2>
+                            <h3 style="color: #464E62; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Top up your account in any <br> convenient way on the P2P <br> platform at favorable rates.</h4>
+                            </div>
+                        </div>
+                    </div>   
+                    
+                    <div style="text-align: center; margin-top: 5rem;">
+                        <div>
+                            <h1 style=" font-size: 3rem; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: white;">Register your account now <br> and start to trade</h1>
+                        </div>
+                        <div style=" margin-left: 46.8rem; text-align: center; background-color: #2d2f32d0; height: 5px; width: 320px; border-radius: 10px; padding: 20px; display: flex; gap: 20px; align-items: center;">
+                            <i style="color: white;" class="bi bi-envelope"></i>  <input style="background: none; color: white; border: 10px solid white; outline-style: none; border: none; border-radius: 5px;" placeholder="Examplegmail.com"  type="text">
+                            <div style="margin-left: 15px;">
+                                <button style="height: 40px; cursor: pointer; width: 104px; border: none; background-color: rgb(7, 188, 233); border-radius: 5px;">Login</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-left: 10rem; margin-top: 15rem;">
+                        <img src="data:image/png;base64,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" alt="">
+
+                        <div style="display: flex; gap: 20px; margin-top: 2rem;">
+                            <i style="font-size: 1.8rem; color: #2b3545;" class="bi bi-telegram"></i>
+                            <i style="font-size: 1.8rem; color: #2b3545;" class="bi bi-facebook"></i> 
+                            <i style="font-size: 1.8rem; color: #2b3545;" class="bi bi-twitter"></i>
+                        </div>
+                        <div style="margin-top: 3rem; display: flex; gap: 10px;">
+                            <button style="height: 40px; cursor: pointer; width: 100px; border: none; background-color: #464E62; color: white; border-radius: 5px;">Register</button>
+                            <button style="height: 40px; cursor: pointer; width: 100px; border: none; background-color: rgb(7, 188, 233); border-radius: 5px;">Login</button>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; margin-left: 90rem; margin-top: -14rem; gap: 50px    ;">
+                        <div style="color: #2b3545;">
+                            <h3 class="h4" style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Trade</h3>   
+                            <h3 class="h4" style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">P2P</h3>      
+                            <h3 class="h4" style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Partners</h3>   
+                            <h3 class="h4" style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Mining</h3>
+                            <h3 class="h4" style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Academy</h3>
+                        </div>
+                        <div style="color: #2b3545;">
+                            <h3 class="h4" style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">PRivacy Policy</h3>
+                            <h3 class="h4" style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit;">Terms of rules</h3>
+                        </div>
+                    </div>
+                    <h2 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: inherit; color: #2b3545; text-align: center; margin-top: 5rem;">Bitlist© All Rights Reserved</h2>
+</body>
+</html>
